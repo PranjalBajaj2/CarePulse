@@ -1,4 +1,4 @@
-
+# CarePulse — Telemedicine & Digital Healthcare Mobile App
 
 A modern, production-grade cross-platform mobile application built with **Flutter & Dart**, architected with **Clean Architecture & Repository Pattern**, and optimized for **telemedicine, digital health records, prescription management, and secure doctor-patient communications**.
 
